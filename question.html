@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Questions</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#F4F7FF]">
+    <section class="max-w-[1300px] w-full mx-auto py-4  ">
+        <section class=" rounded-md py-3 bg-white ">
+
+            <nav class="justify-between flex items-center  ">
+                <div class="flex ml-7 ">
+                    <img src="./assets/logo.png" alt="">
+                    <h1 class="text-3xl ">Dev<span class=" font-bold">Board</span></h1>
+                </div>
+                
+                <a href="main.html" class="block  text-center bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 rounded-md px-4 mx-7">
+                     Back to Dashboard
+                </a>
+            </nav>
+        </section>
+
+        <!-- blog -->
+         <div class="flex justify-center text-2xl font-bold m-3">
+         <h1>Blogs</h1>
+         </div>
+         <!-- question -->
+          <section>
+            <div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white px-3 mt-3">
+            <h3 class="text-xl font-semibold">Question-1: What are the different ways to select an element in the DOM?</h3>
+            </div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white mt-1 px-3">
+            <p>document.getElementById("idName"), &nbsp;        
+                document.getElementsByClassName("class"),&nbsp;  
+                document.getElementsByTagName("div"),&nbsp;      
+                document.querySelector(".class or #id"), &nbsp;  
+                document.querySelectorAll(".class"),       
+            </p>
+            </div>
+            </div>
+
+            <!-- question 2 -->
+            <div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white px-3 mt-3">
+            <h3 class="text-xl font-semibold">Question-2: Difference between innerHTML, innerText, textContent?</h3>
+            </div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white mt-1 px-3">
+            <p>innerHTML → gives/sets the HTML code inside an element,&nbsp;
+                innerText → gives/sets the visible text only ,&nbsp;
+                textContent → gives/sets all text,     
+            </p>
+            </div>
+            </div>
+
+            <div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white px-3 mt-3">
+            <h3 class="text-xl font-semibold">Question-3: What is event delegation?</h3>
+            </div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white mt-1 px-3">
+            <p>Instead of adding event to many child elements, you add event to their parent and check which child was clicked.      
+            </p>
+            </div>
+            </div>
+
+            <div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white px-3 mt-3">
+            <h3 class="text-xl font-semibold">Question-4: What is event bubbling?</h3>
+            </div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white mt-1 px-3">
+            <p>When click a child element, the event goes up to its parents.      
+            </p>
+            </div>
+            </div>
+
+            <div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white px-3 mt-3">
+            <h3 class="text-xl font-semibold">Question-5: Create, Add, Remove elements?</h3>
+            </div>
+            <div class="max-w-[1300px] w-full mx-auto py-4 rounded-md  bg-white mt-1 px-3">
+            <p>Create with createElement,&nbsp; Add with createElement appendChild,&nbsp; remove with createElement remove().      
+            </p>
+            </div>
+            </div>
+          </section>
+
+    </section>
+</body>
+</html>

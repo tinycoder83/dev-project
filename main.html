@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class=" bg-[#F4F7FF] h-full">
+    <section class="max-w-[1300px] w-full mx-auto py-4  ">
+        <section class=" rounded-md py-3 bg-white ">
+
+            <nav class="justify-between flex items-center  ">
+                <div class="flex ml-7 ">
+                    <img src="./assets/logo.png" alt="">
+                    <h1 class="text-3xl ">Dev<span class=" font-bold">Board</span></h1>
+                </div>
+                <p class="text-blue-400">
+                    ---------------------------------------------------------------------------------------</p>
+                <div class="flex justify-around items-center">
+                    <div
+                        class=" flex justify-around items-center border border-hidden bg-[#F4F7FF] rounded-3xl px-4 py-2">
+                        <img src="./assets/checkbox.png" alt="">
+                        <p class="font-bold text-2xl pl-3" id="completed">23</p>
+                    </div>
+                    <div class="mx-7 rounded-full bg-[#F4F7FF] py-2 px-2">
+                        <img src="./assets/theme-btn.png" alt="">
+                    </div>
+                </div>
+
+            </nav>
+        </section>
+        <!-- next -->
+        <section class=" flex py-3  ">
+            <section class="  h-[625px] w-[980px] bg-white rounded-md  ">
+                <section class="  flex  p-5 rounded-md ">
+
+                    <section class=" h-[100px] w-[200px]  bg-[#F4F7FF] p-5 flex justify-between rounded-md mr-4">
+                        <div class=" py-4 px-3 rounded-full bg-white">
+                            <img src="./assets/checkbox.png" alt="">
+                        </div>
+                        <div class="">
+                            <p>Task Assigned</p>
+                            <p id="task" class="font-bold text-2xl">06</p>
+                        </div>
+                    </section>
+
+                    <a href="question.html">
+                        <section
+                            class="h-[100px] w-[490px] bg-gradient-to-r from-blue-600 to-blue-300 flex justify-between rounded-md px-8 py-3 pr-20 cursor-pointer hover:opacity-90 transition">
+                            <div>
+                                <img src="./assets/board.png" alt="">
+                            </div>
+                            <h3 class="px-5 py-2 font-semibold text-white text-lg">Discover Something New Today!</h3>
+                        </section>
+                    </a>
+
+
+                    <!-- <section id="question" class="h-[100px] w-[490px] bg-gradient-to-r from-blue-600 to-blue-300 flex justify-between rounded-md px-8 py-3 pr-20">
+                        <div class=" ">
+                            <img src="./assets/board.png" alt="">
+                        </div>
+                        <h3 class="px-5 py-2 font-semibold text-white text-lg">Discover Something New Today!</h3>
+                    </section> -->
+
+                    <div class="h-[100px] w-[214px]  ml-4  ">
+                        <section class="  bg-[#F4F7FF]  p-5 flex justify-between rounded-md">
+                            <div class=" py-4 p-3 rounded-full bg-white">
+                                <img src="./assets/calender.png" alt="">
+                            </div>
+                            <div id="current-date">
+                                <!-- JS will insert the current date here -->
+                            </div>
+                        </section>
+                    </div>
+
+                </section>
+
+                <!-- next start -->
+                <section class=" flex  mx-5  rounded-md">
+                    <section class="flex justify-center  ">
+                        <div class="h-[230px] w-[300px] bg-[#F4F7FF] p-4 ">
+
+                            <div>
+                                <div>
+                                    <div class="text-center border h-[30px] w-[90px] bg-white border-hidden rounded-md">
+                                        <p>ShopEase</p>
+                                    </div>
+                                    <div class=" text-xl py-2 font-semibold">
+                                        <h2> Fix Mobile Button Issue </h2>
+                                    </div>
+                                    <div class="text-sm border-double bg-white p-3 rounded-md text-[#4c4b4b]">
+                                        <p>Debug using Chrome DevTools, check for overlappin</p>
+                                    </div>
+                                </div>
+                                <p>-----------------------------------------</p>
+                                <div class="flex justify-between items-center ">
+                                    <div>
+                                        <p class="text-sm">Deadline</p>
+                                        <p class="">21 March, 2025</p>
+
+                                    </div>
+                                    <button class="complete-btn bg-[#3752FD] w-[90px] h-[35px] rounded-md text-white "
+                                        data-task="Fix Mobile Button Issue">Complete</button>
+
+                                </div>
+                            </div>
+
+
+                        </div>
+
+
+                        <!-- next -->
+
+                        <div class="h-[230px] w-[300px] bg-[#F4F7FF] mx-5  rounded-md ">
+                            <section class=" flex p-4 ">
+                                <div>
+                                    <div>
+                                        <div
+                                            class="text-center border h-[30px] w-[90px] bg-white border-hidden rounded-md">
+                                            <p>ClouldSync</p>
+                                        </div>
+                                        <div class=" text-xl py-2 font-semibold">
+                                            <h2> Add Dark Mode </h2>
+                                        </div>
+                                        <div class="text-sm border-double bg-white p-3 rounded-md text-[#4c4b4b]">
+                                            <p>Store the user's preference in localStorage, update CSS variables </p>
+                                        </div>
+                                    </div>
+                                    <p>-----------------------------------------</p>
+                                    <div class="flex justify-between items-center ">
+                                        <div>
+                                            <p class="text-sm">Deadline</p>
+                                            <p class="">21 March, 2025</p>
+
+                                        </div>
+                                        <button
+                                            class="complete-btn bg-[#3752FD] w-[90px] h-[35px] rounded-md text-white"
+                                            data-task="Add Dark Mode ">Complete</button>
+                                    </div>
+                                </div>
+
+                            </section>
+
+                        </div>
+
+                        <!-- next -->
+                        <div class="h-[230px] w-[300px] bg-[#F4F7FF]   rounded-md ">
+                            <section class=" flex p-4 ">
+                                <div>
+                                    <div>
+                                        <div
+                                            class="text-center border h-[30px] w-[90px] bg-white border-hidden rounded-md">
+                                            <p>SwiftPay</p>
+                                        </div>
+                                        <div class=" text-xl py-2 font-semibold">
+                                            <h2> Optimize Home Page </h2>
+                                        </div>
+                                        <div class="text-sm border-double bg-white p-3 rounded-md text-[#4c4b4b]">
+                                            <p>Debug using Chrome DevTools, check for overlappin</p>
+                                        </div>
+                                    </div>
+                                    <p>-----------------------------------------</p>
+                                    <div class="flex justify-between items-center ">
+                                        <div>
+                                            <p class="text-sm">Deadline</p>
+                                            <p class="">21 March, 2025</p>
+
+                                        </div>
+                                        <button
+                                            class="complete-btn bg-[#3752FD] w-[90px] h-[35px] rounded-md text-white"
+                                            data-task="Optimize Home Page">Complete</button>
+                                    </div>
+                                </div>
+
+                            </section>
+
+                        </div>
+                    </section>
+                </section>
+
+                <!-- then down next -->
+                <section class="flex justify-center mt-3 ">
+                    <div class="h-[230px] w-[300px] bg-[#F4F7FF] p-4 ">
+
+                        <div>
+                            <div>
+                                <div class="text-center border h-[30px] w-[90px] bg-white border-hidden rounded-md">
+                                    <p>Meta</p>
+                                </div>
+                                <div class=" text-xl py-2 font-semibold">
+                                    <h2> Add New Emoji </h2>
+                                </div>
+                                <div class="text-sm border-double bg-white p-3 rounded-md text-[#4c4b4b]">
+                                    <p>Debug using Chrome DevTools, check for overlappin</p>
+                                </div>
+                            </div>
+                            <p>-----------------------------------------</p>
+                            <div class="flex justify-between items-center ">
+                                <div>
+                                    <p class="text-sm">Deadline</p>
+                                    <p class="">21 March, 2025</p>
+
+                                </div>
+                                <button class="complete-btn bg-[#3752FD] w-[90px] h-[35px] rounded-md text-white"
+                                    data-task="Add New Emoji">Complete</button>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- next -->
+
+                    <div class="h-[230px] w-[300px] bg-[#F4F7FF] mx-5  rounded-md ">
+                        <section class=" flex p-4 ">
+                            <div>
+                                <div>
+                                    <div class="text-center border h-[30px] w-[90px] bg-white border-hidden rounded-md">
+                                        <p>Google LLC</p>
+                                    </div>
+                                    <div class=" text-xl py-2 font-semibold">
+                                        <h2> Integrate OpenAI API</h2>
+                                    </div>
+                                    <div class="text-sm border-double bg-white p-3 rounded-md text-[#4c4b4b]">
+                                        <p>Debug using Chrome DevTools, check for overlappin</p>
+                                    </div>
+                                </div>
+                                <p>-----------------------------------------</p>
+                                <div class="flex justify-between items-center ">
+                                    <div>
+                                        <p class="text-sm">Deadline</p>
+                                        <p class="">21 March, 2025</p>
+
+                                    </div>
+                                    <button class="complete-btn bg-[#3752FD] w-[90px] h-[35px] rounded-md text-white"
+                                        data-task="Integrate Open API">Complete</button>
+                                </div>
+                            </div>
+
+                        </section>
+
+                    </div>
+
+                    <!-- next -->
+                    <div class="h-[230px] w-[300px] bg-[#F4F7FF]   rounded-md ">
+                        <section class=" flex p-4 ">
+                            <div>
+                                <div>
+                                    <div class="text-center border h-[30px] w-[90px] bg-white border-hidden rounded-md">
+                                        <p>Glassdoar</p>
+                                    </div>
+                                    <div class=" text-xl py-2 font-semibold">
+                                        <h2> Improve Job Searcing </h2>
+                                    </div>
+                                    <div class="text-sm border-double bg-white p-3 rounded-md text-[#4c4b4b]">
+                                        <p>Debug using Chrome DevTools, check for overlappin</p>
+                                    </div>
+                                </div>
+                                <p>-----------------------------------------</p>
+                                <div class="flex justify-between items-center ">
+                                    <div>
+                                        <p class="text-sm">Deadline</p>
+                                        <p class="">21 March, 2025</p>
+
+                                    </div>
+                                    <button class="complete-btn bg-[#3752FD] w-[90px] h-[35px] rounded-md text-white"
+                                        data-task="Improve Job Searcing">Complete</button>
+                                </div>
+                            </div>
+
+                        </section>
+
+                    </div>
+                </section>
+            </section>
+
+
+
+            <!-- another section right  -->
+            <section class="h-[625px] w-[300px] bg-white ml-4 rounded-md ">
+
+                <div class="justify-center flex  mt-5">
+                    <img class="px-3" src="./assets/activity.png" alt="">
+                    <h2>Activity Log</h2>
+                </div>
+                <div class="  text-white flex justify-center  ">
+                    <button id="clear-history" class="h-[35px] w-[110px] bg-[#3752FD]  rounded-md m-3">clear
+                        history</button>
+
+                </div>
+                <div id="activity-log" class="p-4 text-sm text-gray-700 overflow-y-auto h-[400px]"></div>
+
+
+            </section>
+
+        </section>
+    </section>
+    <script src="./script/script.js"></script>
+    <script src="./script/history.js"></script>
+    <script src="./script/date.js"></script>
+    <script src="./script/question.js"></script>
+
+</body>
+
+</html>
